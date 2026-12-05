@@ -14,8 +14,8 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
 
         char user = 'q';
-        String ozzyPath = "src/practice/musicplayer/ozzy.wav";
-        File file = new File(ozzyPath);
+        String songPath = "src/practice/musicplayer/song.wav";
+        File file = new File(songPath);
         Clip clip = readingFile(file);
         do{
           
