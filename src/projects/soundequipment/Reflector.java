@@ -1,6 +1,6 @@
 package projects.soundequipment;
 
-public class Reflector extends Equipament
+public class Reflector extends Equipment
 {
     int ledsQuantity;
     Reflector(String name, double dailyValue, int ledsQuantity)

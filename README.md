@@ -12,7 +12,7 @@ Small domain models I designed myself, each using abstract classes, interfaces, 
 | [`library`](src/projects/library) | Loans of books and DVDs to members | Abstract `LibraryItem`, `AgeRestricted` interface, money handling |
 | [`parking`](src/projects/parking) | Parking lot with tickets per vehicle type | Abstract `Vehicle`, `Car` / `Motorcycle` / `ElectricCar`, `Electric` interface |
 | [`store`](src/projects/store) | Customers, products and orders | Abstract `Product`, `Drink` / `Sandwich`, `Chillable` interface |
-| [`soundequipment`](src/projects/soundequipment) | Rental of sound equipment for a client | Abstract `Equipament`, `Tester` interface, interactive menu |
+| [`soundequipment`](src/projects/soundequipment) | Rental of sound equipment for a client | Abstract `Equipment`, `Microphone` / `Speaker` / `Reflector`, `Tester` interface, interactive menu |
 | [`studenttraining`](src/projects/studenttraining) | Gym workouts and calories burned per student | Composition, collections |
 | [`playlist`](src/projects/playlist) | Interactive playlist manager | `ArrayList`, menus, input handling |
 
@@ -48,6 +48,7 @@ javac -d out $(find src -name "*.java")
 # run any class with a main method, using its package name
 java -cp out projects.hotel.Main
 java -cp out practice.hangman.Main
+java -cp out practice.NumberGuessingGame
 java -cp out oop.polymorphism.Main
 ```
 

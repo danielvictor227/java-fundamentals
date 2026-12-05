@@ -8,14 +8,14 @@ public class Main {
     public static void main(String[] args) {
         int counter;
         
-        Cliente cliente;
-        Equipament[] equipament = { new Microfone("Shure R8", 200, true),
-                new caixaDeSom("JBL 915", 400, 1500),
+        Client cliente;
+        Equipment[] equipament = { new Microphone("Shure R8", 200, true),
+                new Speaker("JBL 915", 400, 1500),
                 new Reflector("Luz de Serviço", 900, 200) };
 
         
         cliente = cadastrarCliente();
-        Locacao locacao = new Locacao(cliente);
+        Rental locacao = new Rental(cliente);
 
         
         imprimirEquipamentos(equipament);
@@ -28,7 +28,7 @@ public class Main {
         System.out.println("Ending...");
     }
 
-    static Cliente cadastrarCliente() {
+    static Client cadastrarCliente() {
         String name;
         String telephone;
 
@@ -37,22 +37,22 @@ public class Main {
         System.out.print("Insert your telephone: ");
         telephone = scanner.nextLine();
 
-        Cliente cliente = new Cliente(name, telephone);
+        Client cliente = new Client(name, telephone);
         return cliente;
     }
-    static void imprimirEquipamentos(Equipament[] equipament) {
-        for (Equipament equipaments : equipament) {
+    static void imprimirEquipamentos(Equipment[] equipament) {
+        for (Equipment equipaments : equipament) {
             System.out.println(equipaments);
         }
     }
-    static int imprimirSwitch(Equipament[] equipament, Locacao locacao)
+    static int imprimirSwitch(Equipment[] equipament, Rental locacao)
     {
         int counter = 0;
         int days;
         int user = 0; 
         
          do{
-        System.out.print("Select a Equipament to rent(ID Number)(0 to exit): ");
+        System.out.print("Select a Equipment to rent(ID Number)(0 to exit): ");
         user = scanner.nextInt();
         switch(user)
         {
@@ -84,7 +84,7 @@ public class Main {
     } while(user != 0);
     return counter;
     }
-    static void testar(Locacao locacao, Equipament[] equipament)
+    static void testar(Rental locacao, Equipment[] equipament)
     {
         for(int i = 0; i < locacao.counter; i++)
         {
