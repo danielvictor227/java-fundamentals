@@ -22,3 +22,13 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Build output (javac -d / jpackage)
+out/
+bin/
+build/
+*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
