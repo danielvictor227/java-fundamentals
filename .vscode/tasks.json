@@ -4,7 +4,7 @@
     {
       "label": "Gerar EXE",
       "type": "shell",
-      "command": "jpackage --input . --name GuessGame --main-jar java-fundamentals.jar --main-class practice.guess --type app-image --win-console",
+      "command": "jpackage --input . --name GuessGame --main-jar java-fundamentals.jar --main-class practice.NumberGuessingGame --type app-image --win-console",
       "problemMatcher": []
     },
     {

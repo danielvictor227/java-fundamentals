@@ -9,7 +9,7 @@ public class Main {
         Exercise exercise3 = new Exercise("Crucifixo", 20);
                        
         Student student = new Student("Claudio");
-        Treino treino = new Treino(student);
+        Workout treino = new Workout(student);
 
         treino.adicionar(exercise, 20);
         treino.adicionar(exercise2, 30);
