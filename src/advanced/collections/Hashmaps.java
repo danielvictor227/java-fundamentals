@@ -22,7 +22,7 @@ public class Hashmaps {
 
         /* map.remove("apple"); */
 
-        /* System.out.println(map.get("apple")); */
+o        /* System.out.println(map.get("apple")); */
 
         /*
          * System.out.println(map.containsKey("banana"));
