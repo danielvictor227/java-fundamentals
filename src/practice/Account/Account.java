@@ -1,4 +1,4 @@
-package practice;
+package practice.Account;
 
 public class Account {
     private double balance;
@@ -22,7 +22,7 @@ public class Account {
             throw new IllegalArgumentException("The value to withdraw should be greater than 0");
         }
         if (balance - value < 0) {
-            throw new IllegalArgumentException("Insuffient funds.");
+            throw new SaldoInsuficienteException("Insuffient funds.");
         }
 
         balance -= value;
